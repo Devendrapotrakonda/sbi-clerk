@@ -1,0 +1,5 @@
+{
+  "name": "Current Affairs Quiz Generator",
+  "description": "An interactive quiz application that generates questions from a current affairs document using the Gemini API. Each attempt provides a fresh set of questions.",
+  "requestFramePermissions": []
+}
